@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" type="image/png" href="images/favicon-256.png">
+<title>Whole Family Collective | Stronger caregivers. Stronger families. Stronger futures.</title>
+<meta name="description" content="Whole Family Collective equips caregivers of children with developmental delays or disabilities in Kenya with evidence-based skills, community, and support.">
+<meta property="og:title" content="Whole Family Collective"><meta property="og:description" content="Stronger caregivers. Stronger families. Stronger futures."><meta name="twitter:card" content="summary_large_image">
+<!-- PREVIEW ONLY: replace this link with self-hosted Fraunces + Inter woff2 files before launch -->
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,800&family=Inter:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"NGO","name":"Whole Family Collective","url":"https://wholefamilycollective.org/","email":"hello@wholefamilycollective.org","sameAs":["https://www.linkedin.com/company/wholefamilycollective/"]}</script>
+<style>
+/* Brand palette. Roles vs. the original mockup: paper->cream, ink->navy, green->navy (text/links/logo) and purple (dark bands),
+   brick->coral (accents), ochre->gold, clay->tint (.clay sections keep their class name). */
+:root{--line:#DED6C5;--cream:#F7F4EF;--navy:#0D3B3B;--teal:#1FA59A;--coral:#E4573D;--gold:#F2B705;--purple:#6C63B6;--tint:#EFEAE0;
+--head:Fraunces,Georgia,serif;--body:Inter,system-ui,-apple-system,"Segoe UI",sans-serif}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
+body{margin:0;background:var(--cream);color:var(--navy);font:1.0625rem/1.7 var(--body)}
+img{max-width:100%;display:block}a{color:var(--navy);text-underline-offset:3px}
+:focus-visible{outline:3px solid var(--coral);outline-offset:3px}
+.skip{position:absolute;left:-999px}.skip:focus{left:1rem;top:1rem;background:var(--navy);color:#fff;padding:.6rem 1rem;z-index:20}
+.w{max-width:70rem;margin:0 auto;padding:0 1.25rem}
+h1,h2,h3{font-family:var(--head);font-weight:600;line-height:1.08;margin:0 0 1.5rem;letter-spacing:-.01em}
+h2{font-size:clamp(1.9rem,5.5vw,3.2rem)}h3{font-size:1.35rem;margin-bottom:.75rem}
+p{margin:0 0 1.25rem}
+.note{font-weight:700;font-size:1.2rem;color:var(--coral);margin:0 0 .75rem}
+/* header */
+header{background:var(--cream);border-bottom:1px solid rgba(13,59,59,.15);position:sticky;top:0;z-index:10}
+header .w{display:flex;align-items:center;justify-content:space-between;gap:1rem;min-height:4.25rem}
+.logo{font:800 1.15rem var(--head);color:var(--navy);text-decoration:none;line-height:1.1}
+.logo img{height:40px;width:auto}
+nav ul{display:flex;gap:1.1rem;list-style:none;margin:0;padding:0;align-items:center}
+nav a{color:var(--navy);text-decoration:none;padding:.4rem 0;border-bottom:2px solid transparent;font-size:.95rem}
+nav a:hover,nav a[aria-current]{border-color:var(--coral)}
+nav a.cta,.btn{background:var(--navy);color:#fff;padding:.7rem 1.3rem;border-radius:2px;font-weight:600;text-decoration:none;display:inline-block;border:0;font:600 1rem var(--body);cursor:pointer}
+nav a.cta{padding:.5rem 1rem}nav a.cta:hover,.btn:hover{background:var(--purple)}
+#mb{display:none;background:none;border:2px solid var(--navy);padding:.45rem .8rem;font:600 .95rem var(--body)}
+@media(max-width:62rem){#mb{display:block}nav ul{display:none;position:absolute;left:0;right:0;top:100%;background:var(--cream);flex-direction:column;align-items:flex-start;padding:1rem 1.25rem 1.5rem;border-bottom:1px solid rgba(13,59,59,.15)}nav ul.open{display:flex}}
+/* hero: the 23 hours */
+.hero{padding:3rem 0 0;overflow:hidden}
+.hero .w{display:grid;gap:2rem}
+.hero h1{font-size:clamp(2.1rem,7vw,4.6rem);font-weight:400;line-height:1.05;margin:0;max-width:17ch;animation:rise .9s ease both}
+.hero h1 b{display:block;font-weight:800;font-size:clamp(9rem,40vw,25rem);line-height:.78;color:var(--coral);letter-spacing:-.06em;margin:.15em 0 0 -.04em}
+@keyframes rise{from{opacity:0;transform:translateY(14px)}}
+.ph{background:var(--tint);aspect-ratio:3/4;position:relative;overflow:hidden}
+.ph img{width:100%;height:100%;object-fit:cover}
+.ph:after{content:"";position:absolute;left:0;bottom:0;width:38%;height:10px;background:var(--gold)}
+.lede p{font-size:1.2rem}
+@media(min-width:52rem){.hero .w{grid-template-columns:1.5fr 1fr;gap:3.5rem}.hero .ph{margin-top:3rem;aspect-ratio:3/4.4}.lede{max-width:34rem}}
+section.b{padding:4rem 0}.clay{background:var(--tint);--line:#D3CAB6}
+/* stats */
+.stats{display:grid;gap:3rem}
+.stat b{display:block;font:800 clamp(4.5rem,18vw,9.5rem)/.85 var(--head);color:var(--coral);letter-spacing:-.04em}
+.stat p{margin:.6rem 0 .3rem}.stat small{display:block;font-size:.9rem;border-left:4px solid var(--teal);padding-left:.7rem;max-width:34ch}
+@media(min-width:52rem){.stats .stat{max-width:34rem}.stat:nth-child(2){margin-left:22%}.stat:nth-child(3){margin-left:44%}}
+/* pillars: a path with honest statuses */
+.path{border-left:3px solid var(--navy);margin-left:.4rem;padding-left:1.6rem}
+.step{position:relative;padding:0 0 2.2rem}
+.step:before{content:"";position:absolute;left:-2.15rem;top:.55rem;width:.9rem;height:.9rem;background:var(--coral);border-radius:50%}
+.step:nth-child(2):before{background:var(--cream);border:3px solid var(--coral)}
+.step:nth-child(3):before{background:var(--cream);border:3px dashed var(--navy)}
+.step .st{font-weight:700;font-size:1.2rem;color:var(--coral)}
+/* values */
+.cols{display:grid;gap:1.5rem}
+@media(min-width:52rem){.cols{grid-template-columns:repeat(3,1fr)}}
+.dark{background:var(--purple);--line:#574F9A;color:#fff}.dark a{color:#fff}.dark .btn{background:var(--gold);color:var(--navy)}.dark .btn:hover{background:#fff}.dark :focus-visible{outline-color:#fff}
+.quote{font:400 clamp(1.5rem,4vw,2.4rem)/1.25 var(--head);text-wrap:pretty;border-left:6px solid var(--coral);padding-left:1.2rem}
+/* pages */
+.js .pg{display:none}.js .pg.on{display:block}
+.ph-head{padding:3.5rem 1.25rem 0}.ph-head h1{font-size:clamp(2.4rem,7vw,4.8rem);margin:0}.ph-head::after{content:"";display:block;border-bottom:1px solid var(--navy);margin-top:2rem}.ph-head+section.b{padding-top:3rem}
+.bio{display:grid;gap:1.5rem;padding:3rem 0;border-top:1px solid var(--navy)}article.bio:first-of-type{border-top:0}
+@media(min-width:52rem){.bio{grid-template-columns:16rem 1fr;gap:3rem}.bio:nth-of-type(even){grid-template-columns:1fr 16rem}.bio:nth-of-type(even) .pic{order:2}}
+.bio .ph{aspect-ratio:1/1.15}
+.res{display:flex;align-items:center;min-height:8rem}.res p{margin:0}
+.cols.c2,.cols.c4{grid-template-columns:1fr}
+@media(min-width:40rem){.cols.c2,.cols.c4{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:62rem){.cols.c4{grid-template-columns:repeat(4,1fr)}}
+.ph.empty:before{content:attr(data-l);position:absolute;inset:0;display:grid;place-items:center;font:600 .9rem var(--body);color:var(--navy);padding:1rem;text-align:center}
+form{display:grid;gap:1rem;max-width:36rem;margin:0 auto}
+label{font-weight:600;display:grid;gap:.3rem}
+input,select,textarea{font:inherit;padding:.7rem;border:2px solid var(--navy);background:#fff;border-radius:2px;width:100%}
+.empty{border:2px dashed var(--navy);padding:1.2rem;display:flex;align-items:center;min-height:8rem}.empty p{margin:0}.ph.empty{display:block;min-height:0}
+footer{padding:2.5rem 0;font-size:.9rem;border-top:1px solid var(--navy)}
+footer ul{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:1rem 1.4rem}footer p{max-width:none}
+h4{font-family:var(--head);font-weight:600;font-size:1.2rem;line-height:1.15;margin:0 0 .75rem}
+.lst{margin:0 0 1.2rem;padding-left:1.25rem}.lst li{margin:0 0 .6rem}.lst li::marker{color:var(--coral)}
+@media(min-width:52rem){.path{display:grid;grid-template-columns:repeat(3,1fr);gap:3rem;border-left:0;border-top:3px solid var(--navy);margin-left:0;padding:2rem 0 0}
+.step{padding:0}.step:before{left:0;top:-2.55rem}}
+.wide h2{max-width:none;text-wrap:balance}.wide p:not(.quote){max-width:none;font-size:1.2rem}
+.ic{width:3.25rem;height:3.25rem;display:grid;place-items:center;margin:0 0 1rem;border-radius:12px}
+.ic svg{width:1.75rem;height:1.75rem;fill:none;stroke:#fff;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.ic.navy{background:var(--navy)}.ic.coral{background:var(--coral)}.ic.purple{background:var(--purple)}.ic.teal{background:var(--teal)}
+.ctr{max-width:36rem;margin:0 auto}.ctr p{max-width:none}
+.mid{text-align:center}.mid .ic{margin-left:auto;margin-right:auto}
+.card{background:rgba(255,255,255,.5);color:var(--navy);border:2px solid var(--line);border-radius:20px;padding:2rem 1.5rem}.lede.card{padding:2.5rem 2rem;align-self:start}
+.card p:last-child{margin-bottom:0}
+.legal{font-size:.8rem;font-style:italic;margin:0 0 .6rem}.legal.plain{font-style:normal}
+.li{margin:1rem 0 0;text-align:center}.li a{display:inline-block;color:var(--navy)}.li a:hover{color:var(--purple)}.li svg{width:1.9rem;height:1.9rem;fill:currentColor;display:block}
+/* spacing system: the same vertical rhythm on every page */
+figure{margin:0}
+.bio h2{margin:0 0 .25rem}.bio .note{margin-bottom:1.25rem}.bio p:last-child{margin-bottom:0}
+:is(.b .w,.wide,.ctr)>*{margin-top:0;margin-bottom:0}
+:is(.b .w,.wide,.ctr)>*+*{margin-top:1.25rem}
+:is(.b .w,.wide,.ctr)>*+:is(h2,h3){margin-top:2.5rem}
+:is(.b .w,.wide,.ctr)>:is(.stats,.path,.cols,.quote,.ctr,form,.empty,figure),
+:is(.b .w,.wide,.ctr)>:is(.stats,.path,.cols,.quote,.ctr,form,.empty,figure)+*{margin-top:2.5rem}
+:is(.b .w,.wide,.ctr)>h2+*{margin-top:1.5rem}
+:is(.b .w,.wide,.ctr)>:is(h3,h4)+*{margin-top:.75rem}
+:is(.b .w,.wide,.ctr)>.note+*{margin-top:.75rem}
+:is(.b .w,.wide,.ctr)>.note+:is(.cols,.stats,.path){margin-top:1.5rem}
+:is(.b .w,.wide,.ctr)>:first-child{margin-top:0}
+.fbar{display:flex;align-items:center;justify-content:space-between;gap:1rem}.fbar{margin-bottom:1rem}.fbar .logo{margin:0}
+footer .soc{gap:1rem;margin:0}footer .soc a{display:block;color:var(--navy)}footer .soc a:hover{color:var(--purple)}footer .soc svg{width:1.7rem;height:1.7rem;fill:currentColor;display:block}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header><div class="w">
+<a class="logo" href="#home" aria-label="Whole Family Collective, home"><img src="images/logo-horizontal.png" alt="Whole Family Collective" width="170" height="40" onerror="this.replaceWith('Whole Family Collective')"></a>
+<button id="mb" aria-expanded="false" aria-controls="nl">Menu</button>
+<nav aria-label="Main"><ul id="nl">
+<li><a href="#vision">Vision &amp; Values</a></li><li><a href="#team">Team</a></li><li><a href="#learning">Learning &amp; Impact</a></li>
+<li><a href="#contact">Contact Us</a></li>
+<li><a class="cta" href="#caregiver">I’m a caregiver</a></li></ul></nav>
+</div></header>
+
+<main id="main" tabindex="-1">
+
+<!-- HOME -->
+<div class="pg on" id="home">
+<section class="hero"><div class="w">
+<h1>A child spends an hour with a specialist. Their caregiver is there for the other <b>23.</b></h1>
+<div class="lede card">
+<p><strong>We help caregivers help their children thrive.</strong></p>
+<p>We equip caregivers in Nairobi, Kenya with practical, evidence-based skills to support children with developmental delays or disabilities.</p>
+<p><a class="btn" href="#contact">Contact Us</a></p></div>
+</div></section>
+
+<section class="b clay" style="margin-top:4rem"><div class="w">
+<div class="wide"><p class="note">Why Caregivers?</p>
+<h2>Caregivers often carry this alone.</h2>
+<p>Discovering a child has a developmental delay or disability is overwhelming. In Kenya, stigma isolates families, and specialized support is rare and unaffordable. Caregivers often carry this alone.</p></div>
+<div class="stats">
+<div class="stat"><b>317M+</b><p>Children and adolescents worldwide are affected by developmental delays or disabilities.</p><small><a href="https://www.tandfonline.com/doi/full/10.1080/20473869.2025.2581660">Global Burden of Disease estimates (2021)</a></small></div>
+<div class="stat"><b>10×</b><p>A child is about 10 times more likely to have a developmental disability before age 5 than to die before age 5.</p><small><a href="https://www.thelancet.com/journals/langlo/article/PIIS2214-109X(21)00488-5/fulltext">Global Research on Developmental Disabilities Collaborators, The Lancet Global Health (2022)</a></small></div>
+<div class="stat"><b>1 in 6</b><p>Children aged 0–3 in Nairobi County do not reach their developmental milestones.</p><small><a href="https://www.aku.edu/ihd/Documents/ECD_Nairobi_Policy_Brief_2025.pdf">Aga Khan University, Institute for Human Development (2025)</a></small></div>
+</div>
+<div class="wide"><p>A child’s development doesn’t only happen in clinics. It happens at home—playing, eating, getting dressed.</p>
+<p><strong>We turn those everyday moments into opportunities for growth.</strong></p></div>
+</div></section>
+
+<section class="b" id="pillars"><div class="w">
+<p class="note">Our Work</p>
+<h2 style="max-width:none">Equipping caregivers. Offering community. Strengthening systems.</h2>
+<p>Our program operates on three core pillars:</p>
+<div class="path">
+<div class="step"><span class="st">Launching soon</span><h3>Caregiver Skills Training</h3><p>We’re starting with the <a href="https://www.who.int/teams/mental-health-and-substance-use/treatment-care/who-caregivers-skills-training-for-families-of-children-with-developmental-delays-and-disorders">WHO Caregiver Skills Training program</a> in Nairobi. Field-tested in 30+ countries, it empowers caregivers with communication, daily living, and wellbeing strategies through daily routines.</p></div>
+<div class="step"><span class="st">Coming next</span><h3>Peer Support</h3><p>We want caregivers to build meaningful support networks. Once our first cohort completes training, we’ll begin building peer networks where caregivers can share experiences and learn from one another.</p></div>
+<div class="step"><span class="st">Long-term</span><h3>Ecosystem Strengthening</h3><p>Over time, we aim to work with government and system partners to scale effective caregiver support nationally.</p></div>
+</div></div></section>
+
+<section class="b clay"><div class="w">
+<div class="wide"><p class="note">Where We Work &amp; Why Now</p>
+<h2>Starting in Nairobi. Building across Kenya.</h2>
+<p>Kenya has made meaningful progress on disability inclusion, with three major recent milestones: <a href="https://ncpwd.go.ke/persons-with-disabilities-national-policy/">Persons with Disabilities National Policy (2024)</a>, <a href="https://new.kenyalaw.org/akn/ke/act/2025/4/eng@2025-05-13">Persons with Disabilities Act (2025)</a>, and the <a href="https://kenya.un.org/en/321667-kenya-joint-disability-inclusion-strategy-2025%E2%80%932027">Joint Disability Inclusion Strategy (2025–2027)</a>.</p>
+<p>Together, these mark a shift from a charity-based approach to a coordinated, rights-based framework for disability inclusion. For caregivers and their children with developmental delays and disabilities, this means stronger legal protections, a mandate for early identification and intervention, and coordinated action across health, education, and social protection systems.</p>
+<p><strong>The foundation is set. The work now is implementation.</strong></p>
+<p>We start in Nairobi, where the need is high and the local ecosystem is strong. We aim to test what works and build toward national scale.</p></div>
+</div></section>
+
+<section class="b" id="toc"><div class="w">
+<div class="wide"><p class="note">Our Theory of Change</p>
+<h2>Equip caregivers. Learn what works.<br>Build what lasts.</h2>
+<p>Caregivers play a central role in supporting children’s development. Evidence shows that caregiver-mediated interventions can strengthen their own wellbeing, skills, and self-confidence and help support children’s communication, engagement, daily living skills, and positive behavior.</p>
+<p>We have an evidence-based starting point. In partnership with existing efforts, we hope to answer:</p>
+<ul class="lst">
+<li><strong>Does it help caregivers?</strong></li>
+<li><strong>Can we deliver it well in Nairobi?</strong></li>
+<li><strong>What does it cost?</strong></li>
+<li><strong>How can new evidence and technology help us do it better?</strong></li>
+<li><strong>What does it take to sustain and scale?</strong></li>
+</ul>
+<p>We will share what we learn openly.</p></div>
+</div></section>
+
+<section class="b clay"><div class="w mid">
+<p class="note">How We Work</p><h2 style="max-width:none">With our Heads, Hearts &amp; Whole Selves</h2>
+<div class="cols flat">
+<div class="card"><span class="ic navy"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="6.5"/><line x1="14.7" y1="14.7" x2="20" y2="20"/></svg></span><h3>Evidence</h3><p>We follow the data, and we’re willing to change course when the evidence changes.</p></div>
+<div class="card"><span class="ic coral"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="8" cy="6.5" r="2.6"/><path d="M3.5 19c0-3 2-5 4.5-5s4.5 2 4.5 5"/><circle cx="16.5" cy="9.5" r="2"/><path d="M13 19c.2-2.4 1.7-4 3.5-4s3.3 1.6 3.5 4"/></svg></span><h3>Family</h3><p>We build with caregivers and communities, not for them, so what we create actually fits their lives.</p></div>
+<div class="card"><span class="ic purple"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="7.5" r="2.6"/><path d="M7 20c0-3.2 2.1-5.3 5-5.3s5 2.1 5 5.3"/><circle cx="4.8" cy="10" r="2"/><path d="M1.2 19c0-2.3 1.4-3.9 3.6-3.9"/><circle cx="19.2" cy="10" r="2"/><path d="M22.8 19c0-2.3-1.4-3.9-3.6-3.9"/></svg></span><h3>Community</h3><p>We strengthen what already exists, rather than building something parallel to it.</p></div>
+</div></div></section>
+
+<section class="b dark"><div class="w mid">
+<h2>How to Help</h2>
+<div class="cols flat">
+<div class="card"><span class="ic navy"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="6" cy="5.5" r="2.2"/><circle cx="18" cy="5.5" r="2.2"/><path d="M6 8.5v6M18 8.5v6"/><path d="M6 10.5l6 3 6-3"/><path d="M6 14.5l-2 6M6 14.5l2 6M18 14.5l-2 6M18 14.5l2 6"/></svg></span><h3>Partner</h3><p>Work with us to strengthen support for families.</p></div>
+<div class="card"><span class="ic coral"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="2.5" y="6.5" width="19" height="11" rx="2"/><circle cx="12" cy="12" r="2.6"/><line x1="6" y1="9.5" x2="6" y2="9.5"/><line x1="18" y1="14.5" x2="18" y2="14.5"/></svg></span><h3>Donate</h3><p>Help us bring evidence-based support to more families.</p></div>
+<div class="card"><span class="ic teal"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="9" cy="8" r="3.5"/><path d="M3 19c0-3.5 2.7-6 6-6s6 2.5 6 6"/><path d="M18 8v5M15.5 10.5h5"/></svg></span><h3>Join</h3><p>Help us build Whole Family Collective from the ground up.</p></div>
+</div>
+<p style="margin-top:2.5rem"><a class="btn" href="#contact">Contact Us</a></p>
+</div></section>
+</div>
+
+<!-- VISION -->
+<div class="pg" id="vision">
+<div class="w ph-head"><h1>Vision, Mission &amp; Values</h1></div>
+<section class="b"><div class="w">
+<p class="note">Our Vision</p>
+<p class="quote">A world where every family navigating developmental delays or disabilities has the knowledge, confidence, relationships, and resources to flourish through every stage of life.</p>
+<figure class="ph" style="aspect-ratio:16/9"><img src="images/mission-mother-child.jpg" alt="A mother and her young child sharing a warm moment together" loading="lazy" onerror="this.remove()"></figure>
+<p class="note">Our Mission</p>
+<h2 style="font-size:clamp(1.5rem,4vw,2.3rem)">We empower caregivers of children with developmental delays and disabilities in Kenya through evidence-based interventions, community partnerships, and sustainable support systems that help families thrive.</h2>
+</div></section>
+<section class="b clay"><div class="w"><p class="note">Our Values</p>
+<div class="cols">
+<div><h3>Integrity</h3><p>We're radically honest, honor our commitments, and admit mistakes quickly.</p></div>
+<div><h3>Dignity &amp; Agency</h3><p>We design alongside caregivers and communities, share ownership, and respect local expertise.</p></div>
+<div><h3>Rigor</h3><p>We measure what matters, test assumptions, and change course when the evidence changes.</p></div>
+<div><h3>Courage</h3><p>We choose the harder right over the easier wrong, and don't shy away from difficult problems, decisions, or conversations.</p></div>
+<div><h3>Humility</h3><p>We stay curious, seek feedback early, and recognize there's something to learn from everyone.</p></div>
+<div><h3>Collaboration</h3><p>We share knowledge generously, partner openly, and leave every system stronger than we found it.</p></div>
+</div></div></section>
+<section class="b dark"><div class="w"><h2>Families can't flourish alone. Neither can we.</h2><p>If you share our conviction that families deserve better, let’s build together.</p><a class="btn" href="#contact">Get in Touch</a></div></section>
+</div>
+
+<!-- TEAM -->
+<div class="pg" id="team">
+<div class="w ph-head"><h1>Team</h1></div>
+<div class="w">
+<article class="bio"><div class="pic"><figure class="ph" style="margin:0" data-l="Linda Ndungu"><img src="images/team-linda.jpg" alt="Linda Ndungu" loading="lazy" onerror="this.parentNode.classList.add('empty');this.remove()"></figure><p class="li"><a href="https://www.linkedin.com/in/linda-ndungu-wambua/" aria-label="Linda Ndungu on LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6.94 8.5H3.56V20h3.38V8.5zM5.25 3a1.97 1.97 0 100 3.94 1.97 1.97 0 000-3.94zM20.44 20h-3.37v-5.6c0-1.34-.03-3.06-1.87-3.06-1.87 0-2.16 1.46-2.16 2.96V20H9.67V8.5h3.24v1.57h.05c.45-.85 1.56-1.75 3.2-1.75 3.42 0 4.05 2.25 4.05 5.18V20z"/></svg></a></p></div>
+<div><h2 style="font-size:2rem">Linda Ndungu</h2><p class="note">Co-Founder &amp; Executive Director</p>
+<p>Linda is a Kenya-based operator and strategist with experience leading and scaling businesses and programs across East Africa. She most recently served as Country Manager for Bolt’s ride-hailing business in Kenya, leading operations across the country. Previously, she spent nine years at Deloitte and Instiglio working across strategy, operations, and program implementation, with earlier experience at Coca-Cola. Her work has spanned program design, implementation, results-based financing, and systems strengthening.</p>
+<p>Her decision to co-found Whole Family Collective builds on this experience and a strong conviction that children with developmental delays and disabilities are more likely to thrive when their caregivers have the knowledge, confidence, relationships, and support they need. Having seen how difficult it can be for families to navigate fragmented services and access practical support, particularly for caregivers raising children on their own, she is deeply committed to helping close these gaps.</p>
+<p>Linda holds a B.Com in Marketing from the University of Nairobi and is a Certified Public Accountant (CPA-K).</p>
+</div></article>
+<article class="bio"><div class="pic"><figure class="ph" style="margin:0" data-l="Krystal Erickson"><img src="images/team-krystal.jpg" alt="Krystal Erickson" loading="lazy" onerror="this.parentNode.classList.add('empty');this.remove()"></figure><p class="li"><a href="https://www.linkedin.com/in/krystalerickson/" aria-label="Krystal Erickson on LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6.94 8.5H3.56V20h3.38V8.5zM5.25 3a1.97 1.97 0 100 3.94 1.97 1.97 0 000-3.94zM20.44 20h-3.37v-5.6c0-1.34-.03-3.06-1.87-3.06-1.87 0-2.16 1.46-2.16 2.96V20H9.67V8.5h3.24v1.57h.05c.45-.85 1.56-1.75 3.2-1.75 3.42 0 4.05 2.25 4.05 5.18V20z"/></svg></a></p></div>
+<div><h2 style="font-size:2rem">Krystal Erickson</h2><p class="note">Co-Founder &amp; Executive Director</p>
+<p>Krystal is a U.S.-based founder, operator, and strategist with more than a decade of experience across healthcare, technology, startups, and professional services. She has held roles at Samsung, Oracle, and early-stage startups, spanning strategy, product, business development, and communications. Prior to co-founding Whole Family Collective, she co-founded an AI healthcare startup through Techstars AI Health.</p>
+<p>Her decision to co-found Whole Family Collective is deeply personal. Growing up alongside her younger brother, Calvin, who has profound non-verbal autism, shaped her conviction that caregivers need dedicated support alongside their children. Through years of community work and experience navigating disability within her own family, she has come to believe that while circumstances differ, caregivers everywhere share a fundamental need: to be seen, heard, and supported through every stage of raising a child.</p>
+<p>Krystal holds an MBA from MIT Sloan School of Management and a B.S. in Product Design Engineering from Stanford University.</p>
+</div></article>
+</div>
+<section class="b dark"><div class="w"><h2>Families can't flourish alone. Neither can we.</h2><p>If you share our conviction that families deserve better, let’s build together.</p><a class="btn" href="#contact">Get in Touch</a></div></section>
+</div>
+
+<!-- LEARNING -->
+<div class="pg" id="learning">
+<div class="w ph-head"><h1>Learning &amp; Impact</h1></div>
+<section class="b"><div class="w">
+<p class="quote">We believe good intentions are not enough. We want to know whether what we do helps families, whether we can deliver it well, and what it takes to reach more families sustainably.</p>
+<p>We’re starting with the <a href="https://www.who.int/teams/mental-health-and-substance-use/treatment-care/who-caregivers-skills-training-for-families-of-children-with-developmental-delays-and-disorders">WHO Caregiver Skills Training</a> program in Nairobi. Our pre-pilot is designed to help us learn what works in practice before we expand.</p>
+</div></section>
+
+<section class="b clay"><div class="w">
+<h2>What We’re Learning</h2>
+<h3>Does it help caregivers?</h3>
+<p>We want to understand whether caregivers feel better equipped and supported in their everyday lives.</p>
+<p>We will look at four things:</p>
+<div class="cols c4"><div class="card"><h4>Confidence</h4><p>Do caregivers feel more capable in their parenting role?</p></div><div class="card"><h4>Wellbeing</h4><p>Do caregivers feel better emotionally and mentally?</p></div><div class="card"><h4>Social support</h4><p>Do caregivers feel more supported and connected?</p></div><div class="card"><h4>Life satisfaction</h4><p>Do caregivers feel more satisfied with their lives overall?</p></div></div>
+<p>With a small first cohort, we will look at changes over time and use what we learn to guide what we test next.</p>
+</div></section>
+
+<section class="b"><div class="w">
+<h3>Can we deliver it well?</h3>
+<p>We will look at the program from three perspectives:</p>
+<div class="cols flat">
+<div class="card"><h4>Caregivers</h4><ul class="lst"><li>Reach, enrollment, attendance, and completion</li><li>Wellbeing and child safeguarding</li><li>Personal experience and feedback</li></ul></div>
+<div class="card"><h4>Facilitators</h4><ul class="lst"><li>Readiness to deliver the program</li><li>Support and supervision needs</li><li>Personal experience and feedback</li></ul></div>
+<div class="card"><h4>Us</h4><ul class="lst"><li>Fidelity to the WHO CST program</li><li>Implementation challenges</li><li>Adaptations and what we learn along the way</li></ul></div>
+</div>
+</div></section>
+
+<section class="b clay"><div class="w">
+<h3>What does it take?</h3>
+<p>We care not only about whether an intervention works, but whether it can be delivered cost-effectively and sustainably.</p>
+<p>Our long-term goal is to understand two things:</p>
+<div class="cols c2"><div class="card"><h4>Cost per participant ($/participant)</h4><p>What does it cost to reach and support each caregiver?</p></div><div class="card"><h4>Cost per WELLBY ($/WELLBY)</h4><p>How much does it cost to generate one year-equivalent of improved wellbeing?</p></div></div>
+<p>The pre-pilot will help us begin building the cost data and measurement systems needed to answer these questions. We do not expect to have reliable cost-effectiveness estimates after a single small cohort.</p>
+<p>As we reach more families and gather more outcome data, we will use this information to understand whether the model can deliver meaningful impact for the resources required and what it would take to reach more families sustainably.</p>
+</div></section>
+
+<section class="b"><div class="w">
+<h2>Results</h2>
+<div class="card res"><p>No results yet. Training has not started. Once we run our field test, we will publish our findings, lessons, and costs here, including what worked, what didn’t, and what we would change.</p></div>
+</div></section></div>
+
+<!-- CAREGIVER -->
+<div class="pg" id="caregiver">
+<div class="w ph-head"><h1>I’m a caregiver</h1></div>
+<section class="b"><div class="w">
+<p>We equip caregivers in Nairobi, Kenya with practical, evidence-based skills to support children with developmental delays or disabilities. Tell us you are interested and we will be in touch.</p>
+<div class="ctr"><form data-mail="hello@wholefamilycollective.org" data-subject="Caregiver interest">
+<label>Name<input name="Name" required autocomplete="name"></label>
+<label>Phone or email<input name="Contact" required></label>
+<label>Where in Nairobi do you live? (optional)<input name="Area"></label>
+<label>Anything you would like us to know (optional)<textarea name="Message" rows="4"></textarea></label>
+<button class="btn" type="submit">Send</button></form>
+<p>Prefer email? Reach us directly at <a href="mailto:hello@wholefamilycollective.org">hello@wholefamilycollective.org</a>.</p>
+<p class="legal">Privacy: We collect and use the personal information you provide through this form to respond to your enquiry and for related legitimate purposes. We handle personal data in accordance with the Kenya Data Protection Act, 2019 and applicable data protection regulations. You have rights in relation to your personal data, including rights to access, correction, and objection to certain processing.</p></div>
+</div></section></div>
+
+<!-- FAQ -->
+<div class="pg" id="faq">
+<div class="w ph-head"><h1>Questions</h1></div>
+<section class="b"><div class="w">
+<h3>What is WHO Caregiver Skills Training?</h3>
+<p>WHO Caregiver Skills Training (CST) is an evidence-based program developed by the World Health Organization for caregivers of children with developmental delays or disabilities. It teaches practical strategies for communication, daily living, play, problem-solving, and caregiver wellbeing that can be used in everyday routines. The program has been field-tested in more than 30 countries. <a href="https://www.who.int/teams/mental-health-and-substance-use/treatment-care/who-caregivers-skills-training-for-families-of-children-with-developmental-delays-and-disorders">Learn more from WHO</a>.</p>
+<h3>Who developed WHO Caregiver Skills Training?</h3>
+<p>WHO Caregiver Skills Training was developed by the World Health Organization in collaboration with partners around the world, including Autism Speaks, to support families of children with developmental delays or disabilities. The program was designed to be practical, culturally adaptable, and deliverable by trained non-specialists in community settings.</p>
+<h3>Who is it for?</h3>
+<p>We support caregivers of children with developmental delays or disabilities. We are starting in Nairobi, Kenya, where we will work with local partners to make evidence-based caregiver support more accessible to families.</p>
+<h3>Why focus on caregivers?</h3>
+<p>Caregivers are with their children every day. Yet families raising children with developmental delays or disabilities often have limited access to practical guidance, community, and support. We believe caregivers should be equipped with skills they can use in everyday moments—at home, during play, and throughout daily routines.</p>
+<h3>Why WHO Caregiver Skills Training?</h3>
+<p>We start with programs that have a strong evidence base rather than creating something from scratch. WHO Caregiver Skills Training was developed for use in low-resource settings and designed to be delivered by trained non-specialists in community settings. We are testing what it takes to deliver the program well in Nairobi.</p>
+<h3>Why start in Nairobi?</h3>
+<p>Nairobi has significant need for early childhood and disability support, alongside a strong network of local organizations and community partners. Starting in one city allows us to learn carefully, build local capacity, and understand what it takes to deliver caregiver support well before expanding.</p>
+<h3>How do you know if your work is helping?</h3>
+<p>We measure what we do. We listen to caregivers, track participation and wellbeing, assess how well programs are delivered, and document what they cost. We use what we learn to improve the program before expanding.</p>
+<h3>Will you create your own programs?</h3>
+<p>Not initially. We believe in starting with interventions that already have evidence behind them. We will first focus on implementing and learning from proven approaches such as WHO Caregiver Skills Training. As we learn what families and communities need, we may adapt or develop additional approaches where there are meaningful gaps.</p>
+<h3>Where do you work?</h3>
+<p>We are starting in Nairobi, Kenya, where there is significant need and a strong local ecosystem of organizations, providers, and community partners. We aim to learn what works in Nairobi and build toward reaching more families across Kenya.</p>
+<h3>How can I help?</h3>
+<p>There are several ways to get involved: partner with us, support our work financially, volunteer your skills, or join our team. <a href="#contact">Get in touch</a> to learn more.</p>
+<h3>Are you a caregiver looking for support?</h3>
+<p>We are currently preparing our first caregiver program in Nairobi. If you are interested in participating or learning about future programs, <a href="#caregiver">get in touch</a>.</p>
+</div></section></div>
+
+<!-- CONTACT -->
+<div class="pg" id="contact">
+<div class="w ph-head"><h1>Get in Touch</h1></div>
+<section class="b"><div class="w">
+<div class="ctr"><form data-mail="hello@wholefamilycollective.org" data-subject="Website enquiry">
+<label>Name<input name="Name" required autocomplete="name"></label>
+<label>Email<input name="Email" type="email" required autocomplete="email"></label>
+<label>Organization (optional)<input name="Organization" autocomplete="organization"></label>
+<label>I'm interested in<select name="Interest" required><option value="">Select one…</option><option>Partnering</option><option>Donating</option><option>Volunteering</option><option>Joining the team</option><option>Something else</option></select></label>
+<label>Message<textarea name="Message" rows="5" required></textarea></label>
+<button class="btn" type="submit">Send Message</button></form>
+<p>Prefer email? Reach us directly at <a href="mailto:hello@wholefamilycollective.org">hello@wholefamilycollective.org</a>.</p>
+<p class="legal">Privacy: We collect and use the personal information you provide through this form to respond to your enquiry and for related legitimate purposes. We handle personal data in accordance with the Kenya Data Protection Act, 2019 and applicable data protection regulations. You have rights in relation to your personal data, including rights to access, correction, and objection to certain processing.</p>
+</div></div></section></div>
+</main>
+
+<footer><div class="w">
+<div class="fbar"><p class="logo"><img src="images/logo-horizontal.png" alt="Whole Family Collective" width="106" height="40"></p>
+<ul class="soc"><li><a href="https://www.linkedin.com/company/wholefamilycollective/" target="_blank" rel="noopener" aria-label="Whole Family Collective on LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6.94 8.5H3.56V20h3.38V8.5zM5.25 3a1.97 1.97 0 100 3.94 1.97 1.97 0 000-3.94zM20.44 20h-3.37v-5.6c0-1.34-.03-3.06-1.87-3.06-1.87 0-2.16 1.46-2.16 2.96V20H9.67V8.5h3.24v1.57h.05c.45-.85 1.56-1.75 3.2-1.75 3.42 0 4.05 2.25 4.05 5.18V20z"/></svg></a></li><li><a href="https://www.facebook.com/wholefamilycollective" target="_blank" rel="noopener" aria-label="Whole Family Collective on Facebook"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg></a></li></ul></div>
+<p><em>Stronger caregivers. Stronger families. Stronger futures.</em></p>
+<ul><li><a href="#home">Home</a></li><li><a href="#vision">Vision, Mission &amp; Values</a></li><li><a href="#team">Team</a></li><li><a href="#faq">Questions</a></li><li><a href="#contact">Contact</a></li></ul>
+<p class="legal">Whole Family Collective is a project of Players Philanthropy Fund, Inc., a Texas nonprofit corporation recognized by IRS as a tax-exempt public charity under Section 501(c)(3) of the Internal Revenue Code (Federal Tax ID: 27-6601178, <a href="https://www.ppf.org/pp">ppf.org/pp</a>). Contributions to Whole Family Collective qualify as tax-deductible to the fullest extent of the law.</p>
+<p class="legal">Photos courtesy of <a href="https://imagesofempowerment.org">Images of Empowerment</a> (CC BY-NC 4.0).</p>
+<p class="legal plain">© 2026 Whole Family Collective. All rights reserved.</p>
+</div></footer>
+
+<script>
+document.documentElement.classList.add("js");
+var P=[].slice.call(document.querySelectorAll(".pg")),ids=P.map(function(p){return p.id}),m=document.getElementById("main"),
+nl=document.getElementById("nl"),mb=document.getElementById("mb");
+function show(){var h=location.hash.slice(1),t=ids.indexOf(h)>-1?h:"home";
+P.forEach(function(p){p.classList.toggle("on",p.id===t)});
+[].forEach.call(document.querySelectorAll("nav a"),function(a){a.getAttribute("href")==="#"+t?a.setAttribute("aria-current","page"):a.removeAttribute("aria-current")});
+nl.classList.remove("open");mb.setAttribute("aria-expanded","false");
+var e=ids.indexOf(h)<0&&h&&document.getElementById(h);
+if(e)e.scrollIntoView();else{window.scrollTo(0,0);m.focus({preventScroll:true})}}
+addEventListener("hashchange",show);show();
+mb.addEventListener("click",function(){var o=nl.classList.toggle("open");mb.setAttribute("aria-expanded",o)});
+[].forEach.call(document.querySelectorAll("form[data-mail]"),function(f){f.addEventListener("submit",function(e){e.preventDefault();
+var b=[].map.call(f.elements,function(x){return x.name&&x.value?x.name+": "+x.value:""}).filter(Boolean).join("\n");
+location.href="mailto:"+f.dataset.mail+"?subject="+encodeURIComponent(f.dataset.subject)+"&body="+encodeURIComponent(b)})});
+</script>
+</body>
+</html>
