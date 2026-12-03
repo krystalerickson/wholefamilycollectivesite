@@ -148,3 +148,5 @@ nav a.cta.give{background:var(--gold);color:var(--navy)}nav a.cta.give:hover{bac
 .duo .bio .bt{grid-row:2;grid-column:1/-1}
 .duo .bio .ph{max-width:none}
 .bio:nth-of-type(even) .pic{order:0}}
+
+.lnk{margin:.35rem 0 0;font-size:.95rem}.lnk a{color:var(--navy);font-weight:600;text-decoration:underline;text-underline-offset:3px}.lnk a:hover{color:var(--purple)}
