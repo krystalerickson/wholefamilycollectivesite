@@ -150,3 +150,33 @@ nav a.cta.give{background:var(--gold);color:var(--navy)}nav a.cta.give:hover{bac
 .bio:nth-of-type(even) .pic{order:0}}
 
 .lnk{margin:.35rem 0 0;font-size:.95rem}.lnk a{color:var(--navy);font-weight:600;text-decoration:underline;text-underline-offset:3px}.lnk a:hover{color:var(--purple)}
+
+/* learning: Theory of Change chain */
+.soft{color:#4F6B6B;font-style:italic}
+.chain{list-style:none;margin:2.5rem 0 0;padding:0;counter-reset:stage}
+.chain .stg{position:relative;padding-left:3.5rem;padding-bottom:1.5rem;counter-increment:stage}
+.chain .stg:last-child{padding-bottom:0}
+.chain .stg::before{content:counter(stage);position:absolute;left:0;top:1.6rem;width:2.4rem;height:2.4rem;border-radius:50%;background:var(--navy);color:#fff;font:700 1rem var(--body);display:flex;align-items:center;justify-content:center}
+.chain .stg::after{content:"";position:absolute;left:1.15rem;top:4.2rem;bottom:-1.4rem;width:2px;background:var(--line)}
+.chain .stg:last-child::after{display:none}
+.chain .card h3{margin:0 0 .75rem}
+.chain .card .lst{margin-bottom:0}
+.chain .its{display:grid;gap:1.25rem 2rem;grid-template-columns:1fr}
+.chain .its h4{font-size:1.1rem;margin:0 0 .35rem}
+.chain .its p{margin:0 0 .4rem}
+.ex{font-style:italic;color:#4F6B6B}
+.chain .me{margin:1.25rem 0 0;padding-top:1rem;border-top:1px solid var(--line);font-size:.95rem}
+.tag{display:inline-block;margin-left:.35rem;padding:.1rem .55rem;border-radius:999px;background:var(--gold);color:var(--navy);font-size:.78rem;font-weight:700;vertical-align:.08em;white-space:nowrap}
+.assump{margin-top:2.5rem}
+.assump summary{cursor:pointer;font:600 1.35rem var(--head);color:var(--navy);padding:1rem 1.5rem;border:2px solid var(--line);border-radius:20px;background:rgba(255,255,255,.5);list-style:none;display:flex;justify-content:space-between;gap:1rem;align-items:center}
+.assump summary::-webkit-details-marker{display:none}
+.assump summary::after{content:"+";font:700 1.6rem var(--body);line-height:1}
+.assump[open] summary::after{content:"\2212"}
+.assump[open] summary{margin-bottom:1.5rem}
+.assump .cols{margin-top:1.5rem}
+.assump .card h4{font-size:1.1rem;margin:0 0 .75rem}
+.assump .card p{margin:0 0 .75rem}
+.assump .lk{font-weight:700;font-size:.85rem;letter-spacing:.04em;text-transform:uppercase;color:#4F6B6B;margin:0 0 .5rem}
+@media(min-width:52rem){.chain .its{grid-template-columns:repeat(3,1fr)}.chain .its:has(>div:nth-child(2):last-child){grid-template-columns:1fr 1fr}.chain .its:has(>div:only-child){grid-template-columns:1fr}.assump .cols.c2{grid-template-columns:1fr 1fr}}
+.chain .its p:last-child{margin-bottom:0}.chain .card h3{margin-bottom:1rem}
+.b .w>.assump{margin-top:2.5rem}
