@@ -167,3 +167,4 @@ nav a.cta.give{background:var(--gold);color:var(--navy)}nav a.cta.give:hover{bac
 .cols.c4 .card p:not(.mtr){margin-bottom:1.25rem}.cols.c4 .card p+.mtr{margin-top:auto}
 .b .w>.dl{margin-top:2rem}
 .cols.c4 .card .mtr{font-size:.85rem}
+.advisors+.advisors{padding-top:0!important}
