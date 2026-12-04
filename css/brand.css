@@ -160,7 +160,6 @@ nav a.cta.give{background:var(--gold);color:var(--navy)}nav a.cta.give:hover{bac
 .hint{display:none;margin:0 0 .75rem;font-size:.9rem;color:#4F6B6B}
 @media(max-width:1099px){.hint{display:block}}
 @media(min-width:1100px){.dgs{width:min(1200px,100vw - 3rem);position:relative;left:50%;transform:translateX(-50%);overflow:visible}.dg{min-width:0}}
-.soft.sm{font-size:.9rem;margin-top:1rem}
 
 /* learning: metric tag inside the four "does it help" cards */
 .cols.c4 .card{display:flex;flex-direction:column}
@@ -168,4 +167,3 @@ nav a.cta.give{background:var(--gold);color:var(--navy)}nav a.cta.give:hover{bac
 .cols.c4 .card p:not(.mtr){margin-bottom:1.25rem}.cols.c4 .card p+.mtr{margin-top:auto}
 .b .w>.dl{margin-top:2rem}
 .cols.c4 .card .mtr{font-size:.85rem}
-.soft{color:#4F6B6B;font-style:italic}
