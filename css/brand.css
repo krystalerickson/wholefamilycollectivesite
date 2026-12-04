@@ -193,3 +193,8 @@ nav a.cta.give{background:var(--gold);color:var(--navy)}nav a.cta.give:hover{bac
 .soft.sm{font-size:.9rem;margin-top:1rem}
 .b .w>.assump+.assump{margin-top:1rem}
 .assump .chain{margin-top:0}
+
+/* learning: metric tag inside the four "does it help" cards */
+.cols.c4 .card{display:flex;flex-direction:column}
+.cols.c4 .card .mtr{margin:auto 0 0;padding:.45rem .75rem;border-radius:10px;background:#E4F1EE;border:2px solid var(--teal);font-size:.9rem;line-height:1.35;color:var(--navy);align-self:flex-start}
+.cols.c4 .card p+.mtr{margin-top:1.25rem}
