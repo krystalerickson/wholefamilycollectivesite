@@ -118,7 +118,7 @@ form.sub .btn{border-radius:12px;padding:.65rem 1.2rem;font-size:.95rem;white-sp
 .fl .logo{margin:0 0 1rem}.fl>p{margin:0 0 1.25rem}.fl ul{margin-bottom:0}
 .fr .soc{margin:0 0 1.5rem;justify-content:flex-end}
 .fr .subscribe{margin:0}.fr .subscribe .legal{max-width:none}
-@media(min-width:52rem){.ftop{grid-template-columns:1fr minmax(0,26rem);gap:3rem;align-items:start}}
+@media(min-width:64rem){.ftop{grid-template-columns:1fr minmax(0,26rem);gap:3rem;align-items:start}}
 .fl>p.ftag{font-size:.8rem}
 /* volunteers: a smaller, secondary team section; name and title on top, photo level with the text below */
 .advisors h2{font-size:clamp(1.5rem,3.6vw,2rem)}
@@ -168,3 +168,6 @@ nav a.cta.give{background:var(--gold);color:var(--navy)}nav a.cta.give:hover{bac
 .b .w>.dl{margin-top:2rem}
 .cols.c4 .card .mtr{font-size:.85rem}
 .advisors+.advisors{padding-top:0!important}
+
+/* footer menu: one compact line on desktop, wraps on small screens */
+.fl ul{gap:.5rem 1.1rem;font-size:.875rem}.fl ul li{white-space:nowrap}
