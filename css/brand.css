@@ -180,3 +180,16 @@ nav a.cta.give{background:var(--gold);color:var(--navy)}nav a.cta.give:hover{bac
 @media(min-width:52rem){.chain .its{grid-template-columns:repeat(3,1fr)}.chain .its:has(>div:nth-child(2):last-child){grid-template-columns:1fr 1fr}.chain .its:has(>div:only-child){grid-template-columns:1fr}.assump .cols.c2{grid-template-columns:1fr 1fr}}
 .chain .its p:last-child{margin-bottom:0}.chain .card h3{margin-bottom:1rem}
 .b .w>.assump{margin-top:2.5rem}
+
+/* learning: Theory of Change diagram */
+.dgw{margin-top:2.5rem}
+.dgs{overflow-x:auto;-webkit-overflow-scrolling:touch}
+.dg{min-width:1000px}
+.dgsvg{display:block;width:100%;height:auto}
+.dgsvg a{cursor:pointer}.dgsvg a:hover circle{fill:var(--tint)}
+.hint{display:none;margin:0 0 .75rem;font-size:.9rem;color:#4F6B6B}
+@media(max-width:1099px){.hint{display:block}}
+@media(min-width:1100px){.dgs{width:min(1400px,100vw - 3rem);position:relative;left:50%;transform:translateX(-50%);overflow:visible}.dg{min-width:0}}
+.soft.sm{font-size:.9rem;margin-top:1rem}
+.b .w>.assump+.assump{margin-top:1rem}
+.assump .chain{margin-top:0}
