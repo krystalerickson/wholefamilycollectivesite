@@ -159,7 +159,7 @@ nav a.cta.give{background:var(--gold);color:var(--navy)}nav a.cta.give:hover{bac
 .dgsvg a{cursor:pointer}.dgsvg a:hover circle{fill:var(--tint)}
 .hint{display:none;margin:0 0 .75rem;font-size:.9rem;color:#4F6B6B}
 @media(max-width:1099px){.hint{display:block}}
-@media(min-width:1100px){.dgs{width:min(1200px,100vw - 3rem);position:relative;left:50%;transform:translateX(-50%);overflow:visible}.dg{min-width:0}}
+@media(min-width:1100px){.dgs{overflow:visible}.dg{min-width:0}}
 
 /* learning: metric tag inside the four "does it help" cards */
 .cols.c4 .card{display:flex;flex-direction:column}
