@@ -183,3 +183,9 @@ nav a.cta.give{background:var(--gold);color:var(--navy)}nav a.cta.give:hover{bac
 .vduo .bio.sm>div:last-child{grid-column:1/-1;grid-row:2}}
 /* keep the top border on the first compact card (overrides article.bio:first-of-type) */
 article.bio.sm{border-top:2px solid var(--line)}
+/* three equal compact cards in a row: photo on top, stacked on narrower screens */
+.trio{display:grid;gap:1.5rem}
+.trio .bio.sm{grid-template-columns:1fr;align-content:start}
+.trio .bio.sm .pic{order:-1;position:static;min-height:0}
+.trio .bio.sm .ph{position:relative;inset:auto;aspect-ratio:1/1.15;max-width:10rem}
+@media(min-width:62rem){.trio{grid-template-columns:repeat(3,1fr)}}
